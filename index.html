@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./css/style.css">
+  <title>SNERE | Beyond Prototypes</title>
+
+</head>
+<body>
+
+
+<!-- ---------- HEADER ---------- --> 
+<header>
+  <div class="menu-icon" onclick="toggleMenu()">&#9776;</div>
+  <div class="header-content">
+    <img src="./images/snere logo.png" alt="SNERE Logo">
+    <div class="header-text">
+      <h1>RC 8501708</h1>
+      <p>Beyond Prototypes</p>
+    </div>
+  </div>
+</header>
+
+
+<!-- ---------- SIDE MENU ---------- -->
+<nav id="sideMenu">
+  <a href="#" class="close-btn" onclick="toggleMenu()">&times;</a>
+  <ul>
+    <li><a href="#problems" onclick="toggleMenu()">What We Solve</a></li>
+    <li><a href="#showcase" onclick="toggleMenu()">What We've Built</a></li>
+    <li><a href="#request" onclick="toggleMenu()">Request a Build</a></li>
+    <hr>
+    <li><a href="https://wa.me/2349045018109" target="_blank">WhatsApp</a></li>
+    <li><a href="tel:+2349045018109">Call</a></li>
+    <li><a href="mailto:info@snere.online">Email</a></li>
+    <li><a href="https://snere.online" target="_blank">Main Website</a></li>
+  </ul>
+</nav>
+
+
+  <!-- ---------- PROBLEMS WE SOLVE ---------- -->
+  <section id="problems">
+    <h2 style="text-align:center;">What We Solve</h2>
+    <div class="problem-grid">
+      <div class="card">
+        <h3>Home Utility</h3>
+        <p>We design durable, smart home tools that simplify daily life — like Tensoline, our advanced retractable system.</p>
+      </div>
+      <div class="card">
+        <h3>Assistive Tech</h3>
+        <p>Developing limb-support systems and exoskeleton-style devices to restore movement and independence.</p>
+      </div>
+      <div class="card">
+        <h3>3D Manufacturing</h3>
+        <p>Rapid prototyping and production using modern 3D fabrication for precision, quality, and innovation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- CONTACT ---------- -->
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact-buttons">
+      <a class="whatsapp" href="https://wa.me/2349045018109" target="_blank">WhatsApp</a>
+      <a class="call" href="tel:+2349045018109">Call</a>
+      <a class="email" href="mailto:info@snere.online">Email</a>
+      <a href="https://snere.online" target="_blank">Main Website</a>
+    </div>
+<br>
+     📱 +234 901 234 5678 |
+📧 info@snere.online  
+  </section>
+
+   <!-- ---------- SHOWCASE SECTION ---------- -->
+  <section id="showcase">
+    <h2 style="text-align:center;">What We've Built</h2>
+    <div class="video-grid">
+      <!-- VIDEO 1 -->
+      <div class="video-card">
+        <iframe 
+          src="https://www.youtube.com/embed/VIDEO_ID_1?autoplay=1&mute=1&loop=1&playlist=VIDEO_ID_1&controls=0" 
+          title="Tensoline System"
+          frameborder="0"
+          allow="autoplay; encrypted-media"
+          allowfullscreen>
+        </iframe>
+        <p>Tensoline — Our advanced retractable clothesline system.</p>
+      </div>
+
+      <!-- VIDEO 2 -->
+      <div class="video-card">
+        <iframe 
+          src="https://www.youtube.com/embed/VIDEO_ID_2?autoplay=1&mute=1&loop=1&playlist=VIDEO_ID_2&controls=0" 
+          title="Assistive Arm Prototype"
+          frameborder="0"
+          allow="autoplay; encrypted-media"
+          allowfullscreen>
+        </iframe>
+        <p>Assistive Arm Support — For stroke recovery and stability.</p>
+      </div>
+
+      <!-- VIDEO 3 -->
+      <div class="video-card">
+        <iframe 
+          src="https://www.youtube.com/embed/VIDEO_ID_3?autoplay=1&mute=1&loop=1&playlist=VIDEO_ID_3&controls=0" 
+          title="3D Manufacturing"
+          frameborder="0"
+          allow="autoplay; encrypted-media"
+          allowfullscreen>
+        </iframe>
+        <p>3D Manufacturing — Building functional prototypes for real-world use.</p>
+      </div>
+    </div>
+
+    <div style="text-align:center; margin-top:30px;">
+      <a href="https://www.youtube.com/@YourChannelName" target="_blank" class="btn-outline">See More</a>
+    </div>
+  </section>
+
+  <!-- ---------- REQUEST A BUILD ---------- -->
+  <section id="request">
+    <div class="request-box">
+      <h2>Have an Idea?</h2>
+      <p>Let’s bring it to life. Chat with us directly to request a custom build or prototype.</p>
+      <a href="https://wa.me/2349045018109" target="_blank" class="btn-request">Request a Build</a>
+    </div>
+  </section>
+
+  <!-- ---------- STATEMENT OF PURPOSE ---------- -->
+  <section id="purpose">
+    <p class="purpose-text">
+      At <strong>SNERE</strong>, we merge creativity with precision — turning imagination into functional design.
+      From household innovation to assistive technologies, we build what the world needs.
+    </p>
+  </section>
+
+
+  <!-- ---------- FOOTER ---------- -->
+  <footer>
+    © 2025 SNERE LTD. <span>RC 8501708</span> | All rights reserved.
+  </footer>
+<script>
+function toggleMenu() {
+  const menu = document.getElementById("sideMenu");
+  if (menu.style.width === "250px") {
+    menu.style.width = "0";
+  } else {
+    menu.style.width = "250px";
+  }
+}
+</script>
+
+
+</body>
+</html>
